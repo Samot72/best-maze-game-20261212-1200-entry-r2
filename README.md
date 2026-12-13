@@ -1,8 +1,8 @@
 # NEON HEIST: Vault Maze
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--maze--game-ff2e88)](https://make.fun/bounty/best-maze-game-20261212-1200)
-[![prize](https://img.shields.io/badge/prize-%24100%20top%2050-ffd23f)](https://make.fun/bounty/best-maze-game-20261212-1200)
-[![play offline](https://img.shields.io/badge/plays-offline%20in%20browser-00e5ff)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/Samot72/best-maze-game-20261212-1200-entry-r2/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/Samot72/best-maze-game-20261212-1200-entry-r2/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 A neon cyberpunk maze heist for the make.fun [best maze game bounty](https://make.fun/bounty/best-maze-game-20261212-1200).
 Repository: https://github.com/Samot72/best-maze-game-20261212-1200-entry-r2
